@@ -1,0 +1,9 @@
+[project]
+name = "expense-tracker-bot"
+version = "0.1.0"
+description = "Telegram bot for expense tracking"
+requires-python = ">=3.10"
+dependencies = [
+    "aiogram>=3.22.0",
+    "python-dotenv>=1.2.1",
+]
